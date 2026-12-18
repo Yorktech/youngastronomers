@@ -6,6 +6,7 @@ import 'katex/dist/katex.min.css';
 import Starfield from "@/components/Starfield";
 import Footer from "@/components/Footer";
 import { BackgroundProvider } from "@/components/BackgroundContext";
+import { Analytics } from "@vercel/analytics/next";
 
 const orbitron = Orbitron({
   subsets: ["latin"],
@@ -36,6 +37,7 @@ export default function RootLayout({ children }) {
           {children}
           <Footer />
         </BackgroundProvider>
+        <Analytics />
       </body>
     </html>
   );
